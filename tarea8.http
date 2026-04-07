@@ -1,0 +1,6 @@
+@tarea8_HostAddress = http://localhost:5008
+
+GET {{tarea8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
